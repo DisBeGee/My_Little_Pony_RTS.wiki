@@ -1,0 +1,19 @@
+#My Little Pony RTS TODO:
+
+##Coding
+
+* Fix Building Collision (too large) and production and view depth when placing. For example, when selecting the building to be placed, it will be below the cliffs and so the view depth should be very high.
+
+* HUD Functionality: Readjust the buttons once HUD art assets are implemented.
+
+* Resources (such as trees and stone) have no collision nor destruction nor resource gain
+
+* Units above and below cliffs will attack each other even if there is no sight. Buildings too, probably.
+
+* Flying units are not implemented at all yet.
+
+##Art
+
+* HUD is needed. Must stylize the HUD so that it looks cartoony.
+
+* Units have no portraits or abilities aside from building. Sprites must be made for bazookas and such.
