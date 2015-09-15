@@ -12,8 +12,18 @@
 
 * Flying units are not implemented at all yet.
 
+* Minimap alerts
+
 ##Art
 
 * HUD is needed. Must stylize the HUD so that it looks cartoony.
 
 * Units have no portraits or abilities aside from building. Sprites must be made for bazookas and such.
+
+* Sound FX and music
+
+* 2 extra buildings for current faction
+
+* Entire second faction
+
+* Polish main menu design
