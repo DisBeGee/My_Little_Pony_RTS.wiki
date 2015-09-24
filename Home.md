@@ -17,6 +17,8 @@
 
 * Make spells work!!
 
+* List of units selected in interface
+
 ##Art
 
 * Units have no portraits or abilities aside from building. Sprites must be made for bazookas and such.
