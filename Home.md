@@ -10,6 +10,10 @@
 
 * Minimap alerts
 
+* Hotkeys
+
+* Shaden Bugfix - Units will go through buildings if building is built in path... Might run recalculation code if building interferes with path
+
 ##Art
 
 * Units have no portraits or abilities aside from building. Sprites must be made for bazookas and such.
@@ -27,3 +31,5 @@
 * Fix Building Collision (too large) and production and view depth when placing. For example, when selecting the building to be placed, it will be below the cliffs and so the view depth should be very high.
 
 * HUD Functionality: Readjust the buttons once HUD art assets are implemented.
+
+* HUD is needed. Must stylize the HUD so that it looks cartoony.
