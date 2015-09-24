@@ -14,6 +14,8 @@
 
 * Shaden Bugfix - Units will go through buildings if building is built in path... Might run recalculation code if building interferes with path
 
+* Make spells work!!
+
 ##Art
 
 * Units have no portraits or abilities aside from building. Sprites must be made for bazookas and such.
