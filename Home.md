@@ -2,7 +2,7 @@
 
 ##Coding
 
-* Resources (such as trees and stone) have no collision nor destruction nor resource gain
+
 
 * Units above and below cliffs will attack each other even if there is no sight. Buildings too, probably.
 ** Minimap Cliff Fog
