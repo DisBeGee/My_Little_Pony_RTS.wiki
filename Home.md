@@ -3,7 +3,6 @@
 ##Coding
 
 
-
 * Units above and below cliffs will attack each other even if there is no sight. Buildings too, probably.
 ** Minimap Cliff Fog
 
@@ -38,3 +37,5 @@
 * HUD Functionality: Readjust the buttons once HUD art assets are implemented.
 
 * HUD is needed. Must stylize the HUD so that it looks cartoony.
+
+* Resources (such as trees and stone) have no collision nor destruction nor resource gain
