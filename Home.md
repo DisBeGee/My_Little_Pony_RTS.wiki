@@ -24,7 +24,7 @@
 
 * Sound FX and music
 
-* 2 extra buildings for current faction
+* 2 extra buildings for current faction - Library + Airbase
 
 * Entire second faction
 
@@ -39,3 +39,10 @@
 * HUD is needed. Must stylize the HUD so that it looks cartoony.
 
 * Resources (such as trees and stone) have no collision nor destruction nor resource gain
+
+##Credits:
+
+http://the-smiling-pony.deviantart.com/art/Flying-horseshoe-cutie-mark-request-284500576 - Horseshoe cutie mark
+http://durpy.deviantart.com/art/Cutie-Mark-Cupcake-Sugarcup-309589384 - Cupcake
+http://creshosk.deviantart.com/art/Scootamark-252399311 - Speed cutie mark
+
