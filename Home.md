@@ -6,13 +6,15 @@
 * Units above and below cliffs will attack each other even if there is no sight. Buildings too, probably.
 ** Minimap Cliff Fog
 
-* Flying units are not implemented at all yet.
+* Flying buildings are not implemented at all yet.
 
 * Minimap alerts
 
 * Hotkeys
 
 * Shaden Bugfix - Units will go through buildings if building is built in path... Might run recalculation code if building interferes with path
+
+* YESSHHHHH - RIP DA PICS OFF DA GAMES!!!! http://mlp-gameloft.wikia.com/wiki/Category:Shops YESHHHH
 
 * Make spells work!!
 
