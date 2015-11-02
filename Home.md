@@ -22,6 +22,8 @@
 
 * BUG - Units not pushing away from collision if near a building
 
+* Make available to play on other computers
+
 ##Art
 
 * Units have no portraits or abilities aside from building. Sprites must be made for bazookas and such.
