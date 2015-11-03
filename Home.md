@@ -24,6 +24,8 @@
 
 * Make available to play on other computers
 
+* obj_building_template_multi step line 276 hardcoded! bad!
+
 ##Art
 
 * Units have no portraits or abilities aside from building. Sprites must be made for bazookas and such.
