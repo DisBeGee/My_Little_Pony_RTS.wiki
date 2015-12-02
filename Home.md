@@ -2,26 +2,28 @@
 
 ##Coding
 
+* Fullscreen mode
+
 * Damage numbers when unit gets attacked
 
-* Units above and below cliffs will attack each other even if there is no sight. Buildings too, probably.
+* X Units above and below cliffs will attack each other even if there is no sight. Buildings too, probably.
 ** Minimap Cliff Fog
 
 * Flying buildings are not implemented at all yet.
 
-* Minimap alerts
+* X Minimap alerts
 
 * Hotkeys
 
 * Shaden Bugfix - Units will go through buildings if building is built in path... Might run recalculation code if building interferes with path
 
-* YESSHHHHH - RIP DA PICS OFF DA GAMES!!!! http://mlp-gameloft.wikia.com/wiki/Category:Shops YESHHHH
+* X YESSHHHHH - RIP DA PICS OFF DA GAMES!!!! http://mlp-gameloft.wikia.com/wiki/Category:Shops YESHHHH
 
-* Make spells work!!
+* X Make spells work!!
 
 * List of units selected in interface
 
-* BUG - Units not pushing away from collision if near a building
+* X BUG - Units not pushing away from collision if near a building
 
 * Make available to play on other computers
 
