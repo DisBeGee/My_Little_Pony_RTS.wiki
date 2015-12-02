@@ -2,6 +2,8 @@
 
 ##Coding
 
+* Menu
+
 * Fullscreen mode
 
 * Damage numbers when unit gets attacked
