@@ -2,6 +2,8 @@
 
 ##Coding
 
+* Flying unit attack anim
+
 * Menu
 
 * Fullscreen mode
