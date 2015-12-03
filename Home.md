@@ -2,11 +2,13 @@
 
 ##Coding
 
+* Winnable game
+
 * Flying unit attack anim
 
-* Menu
+* X Menu
 
-* Fullscreen mode
+* X Fullscreen mode
 
 * Damage numbers when unit gets attacked
 
